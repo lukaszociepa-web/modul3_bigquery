@@ -1,0 +1,9 @@
+[project]
+name = "modul3_bigquery"
+version = "0.1.0"
+description = "modul3_bigquery"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-cloud-storage>=3.8.0"
+]
